@@ -2,7 +2,7 @@
 An atmospheric endless runner: a nameless little flame searches for its stolen name. AI-assisted browser game built with Three.js.
 # Mosslight: The Nameless
 
-[▶ Play it here](https://kitto-xp.github.io/mosslight/)
+[▶ Play it here](https://kitto-xp.itch.io/mosslight)
 
 In this world, a name tells your feet where to go. The Eldest took one.
 Lend your hands to a small white flame and help it ask why.
