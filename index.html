@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mosslight: The Nameless</title>
+<meta name="claude:search" content="Mosslight is an endless 2.5D runner where a nameless wisp searches jungles, ruins, frozen peaks and a creaking bridge for its stolen name. Players jump and slide past pits, boars and bats through changing weather, with a story, sound and saved scores.">
+<link href="https://fonts.googleapis.com/css2?family=Mystery+Quest&family=Special+Elite&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="stage">
+<canvas id="game"></canvas>
+<canvas id="cover" width="1600" height="900"></canvas>
+<div id="hud"><b id="score"></b><span id="sub"></span></div>
+<div id="warn" hidden>!</div>
+<button id="pause" hidden>Pause</button>
+<div id="pad" hidden><div><button data-k="l">◀ Back</button><button data-k="r">Go ▶</button></div><div><button data-k="s">Slide</button><button data-k="j">Jump</button></div></div>
+<div id="menu" class="screen"><h1 id="head"></h1><p id="msg"></p><button id="resume">Resume</button><button id="new">New run</button><button id="cont">Continue</button><button id="opt">Settings</button><button id="home">Title screen</button></div>
+<div id="set" class="screen" hidden><h2>Settings</h2>
+<label>Music<input type="range" id="mv" min="0" max="1" step=".05" value=".5"></label>
+<label>Sound<input type="range" id="sv" min="0" max="1" step=".05" value=".7"></label>
+<label>Brightness<input type="range" id="br" min=".7" max="1.6" step=".05" value="1.05"></label>
+<label>Swipe feel<input type="range" id="se" min=".5" max="2" step=".1" value="1"></label>
+<p>A D or ← → to move. W, ↑ or Space to jump, twice for a double with a shockwave. S or ↓ to slide. Esc pauses.</p><button id="back">Done</button></div>
+<div id="talk" hidden><canvas id="face" width="192" height="192"></canvas><div><h3>The Nameless</h3><p id="line"></p><button id="next">Next</button><button id="skip">Skip</button></div></div>
+</div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="js/paint.js"></script>
+<script src="js/actors.js"></script>
+<script src="js/stage.js"></script>
+<script src="js/audio.js"></script>
+<script src="js/game.js"></script>
+<script src="js/ui.js"></script>
+</body>
+</html>
