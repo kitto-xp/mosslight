@@ -31,5 +31,3 @@ Mystery Quest and Special Elite.
 
 ## Status
 Early test build. Found a bug? Open an issue with your device and browser.
-
-
